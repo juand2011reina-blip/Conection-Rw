@@ -3,12 +3,12 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import { pool } from './db.js';
 
-await pool.query(`
-  CREATE TABLE IF NOT EXISTS movies(id int auto_increment primary key,
-  title varchar(250) NOT NULL,
-  year int NOT NULL,
-  genre varchar(250) NOT NULL)`
-);
+// await pool.query(`
+//  CREATE TABLE IF NOT EXISTS movies(id int auto_increment primary key,
+//  title varchar(250) NOT NULL,
+//  year int NOT NULL,
+//  genre varchar(250) NOT NULL)`
+//);
 
 const PORT = process.env.PORT || 3000;
 const app = express();
